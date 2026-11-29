@@ -1,0 +1,18 @@
+# UI & Graphics
+customtkinter>=5.2.2
+pillow>=11.0.0
+
+# Charts & Data Processing
+matplotlib>=3.10.0
+pandas>=2.2.3
+openpyxl>=3.1.5
+
+# PDF Export
+reportlab>=4.2.5
+
+# Security
+bcrypt>=4.2.1
+
+# Testing & Packaging
+pytest>=8.3.0
+pyinstaller>=6.11.0
